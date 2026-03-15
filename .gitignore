@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.local
+backend/sqlite.db
+backend/sqlite.db-journal
+frontend/.next/
+frontend/out/
+build/
+dist/
+.DS_Store
+*.log
